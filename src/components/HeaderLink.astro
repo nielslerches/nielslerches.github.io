@@ -1,0 +1,30 @@
+---
+import type { HTMLAttributes } from 'astro/types';
+
+type Props = HTMLAttributes<'a'> & { jp?: string };
+
+const { href, jp, class: className, ...props } = Astro.props;
+const pathname = Astro.url.pathname.replace(import.meta.env.BASE_URL, '');
+const subpath = pathname.match(/[^\/]+/g);
+const isActive = href === pathname || href === '/' + (subpath?.[0] || '');
+---
+
+<a href={href} class:list={[className, { active: isActive }]} {...props}>
+	[<slot />{jp && <span class="jp">{jp}</span>}]
+</a>
+<style>
+	.jp {
+		margin-left: 0.4em;
+		font-size: 0.7em;
+		opacity: 0.7;
+	}
+	a {
+		display: inline-block;
+		text-transform: lowercase;
+		color: var(--fg-dim);
+	}
+	a.active {
+		color: var(--accent);
+		font-weight: 700;
+	}
+</style>

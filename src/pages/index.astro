@@ -1,0 +1,44 @@
+---
+import BaseHead from '../components/BaseHead.astro';
+import Footer from '../components/Footer.astro';
+import Header from '../components/Header.astro';
+import { SITE_DESCRIPTION, SITE_TITLE } from '../consts';
+---
+
+<!doctype html>
+<html lang="en">
+	<head>
+		<BaseHead title={SITE_TITLE} description={SITE_DESCRIPTION} />
+	</head>
+	<body>
+		<Header />
+		<main>
+			<h1>terminal // node 01 <span class="cursor"></span></h1>
+			<span class="jp-sub">welcome, operator</span>
+			<div class="grid">
+				<div class="cell"><span class="k">Operator</span><span class="v">Your name here</span></div>
+				<div class="cell"><span class="k">Status</span><span class="v ok">● Online</span></div>
+				<div class="cell"><span class="k">Uptime</span><span class="v">99.9%</span></div>
+				<div class="cell"><span class="k">Firewall</span><span class="v ok">Active</span></div>
+			</div>
+			<h2>Boot log</h2>
+			<pre class="boot" aria-hidden="true">[ OK ] KERNEL ................. LOADED
+[ OK ] NETWORK ................ CONNECTED
+[ OK ] FILESYSTEM ............. MOUNTED
+[WARN] BOUNDARY BETWEEN SELF AND NETWORK ... UNDEFINED</pre>
+			<h2>Overview</h2>
+			<p>
+				Signal acquired. You have reached a terminal on the network: notes, experiments, and
+				fragments of code that did not fit anywhere else. Browse the <a href="/blog">logs</a> or
+				read the <a href="/about">whoami page</a>.
+			</p>
+			<h2>Directives</h2>
+			<div class="panel">
+				<div class="row"><span class="k">01</span><span class="v">Do not run. Do not hide.</span></div>
+				<div class="row"><span class="k">02</span><span class="v">Keep your firewall up in the comments.</span></div>
+				<div class="row"><span class="k">03</span><span class="v">Stay online.</span></div>
+			</div>
+		</main>
+		<Footer />
+	</body>
+</html>

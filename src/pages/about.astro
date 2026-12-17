@@ -1,0 +1,39 @@
+---
+import AboutHeroImage from '../assets/blog-placeholder-about.jpg';
+import Layout from '../layouts/BlogPost.astro';
+---
+
+<Layout
+	title="whoami"
+	description="Operator record. Clearance level: public."
+	pubDate={new Date('August 08 2021')}
+	heroImage={AboutHeroImage}
+>
+	<p>
+		<strong>DESIGNATION:</strong> Your name here<br />
+		<strong>ROLE:</strong> Developer, tinkerer, occasional ghost in the machine<br />
+		<strong>CLEARANCE:</strong> Public<br />
+		<strong>LAST SEEN:</strong> just now
+	</p>
+
+	<h2>Background</h2>
+	<p>
+		Started at an early age, which is to say I started programming before I was old
+		enough to know better. Since then I have spent most of my time somewhere between the
+		keyboard and the network, and the line between the two has become hard to find.
+	</p>
+
+	<h2>Abilities</h2>
+	<ul>
+		<li>Getting up to speed on unfamiliar codebases</li>
+		<li>Deploying firewalls against scope creep</li>
+		<li>Living comfortably in a terminal</li>
+	</ul>
+
+	<h2>Contact</h2>
+	<p>
+		If you want to reach me, send a packet into the void. I may respond. If I don't, I'm
+		probably deep in a terminal and unreachable.
+	</p>
+	<blockquote>Everything is connected, even when it pretends not to be.</blockquote>
+</Layout>
